@@ -68,3 +68,7 @@ python -m pytest -q
 ```
 
 Código bajo la licencia [MIT](LICENSE). CSV Claro no integra ningún proveedor de pago ni aloja archivos.
+
+## Ensayo de entrega automática
+
+Ejecuta `python -m csv_claro.pilot` para probar un pedido ficticio de principio a fin, sin conexión ni dinero. El [estado del ensayo y los pasos para PayPal](docs/entrega.md) explican qué falta antes de aceptar pedidos reales.
