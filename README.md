@@ -4,6 +4,10 @@ Convierte el CSV de un proveedor en un Excel limpio **sin que se pierdan los cer
 
 **Versión 0.1.0:** un único perfil de lista de proveedores en euros. No procesa facturas ni lleva contabilidad. No requiere IA, claves, registro ni pagos.
 
+**[Demo gratis en el navegador](https://csv-claro.nihongodakeno.chatgpt.site)**: prueba un ejemplo o convierte tu CSV sin subirlo ni instalar nada.
+
+**[Pedir acceso al piloto de la API alojada](https://github.com/rickfives/csv-claro/issues/new?template=piloto-api.yml)**: caso de uso y disposición a pagar, sin cobro ni compromiso. No compartas datos privados en la solicitud pública.
+
 ## Probarlo
 
 Requiere Python 3.11 o posterior. Descarga o clona este repositorio y ejecuta estos comandos desde su carpeta:
