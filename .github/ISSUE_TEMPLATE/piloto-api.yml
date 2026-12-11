@@ -30,8 +30,8 @@ body:
     attributes:
       label: Interés en el plan de pago
       options:
+        - "Solo quiero la versión gratuita."
         - "Sí, probaría la API alojada a 9 €/mes si encaja con mi caso."
         - "Sí, tengo presupuesto y quiero valorar una integración a medida."
-        - "Solo quiero la versión gratuita."
     validations:
       required: true
