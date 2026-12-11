@@ -1,0 +1,37 @@
+name: Probar la API alojada
+description: Cuéntanos qué importarías y si pagarías por la API. Sin cobro ni compromiso.
+title: "[Piloto API] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Esta solicitud será pública en GitHub. No adjuntes archivos, correos, credenciales ni datos de tu negocio o sus clientes. No se te cobrará nada.
+  - type: textarea
+    id: caso
+    attributes:
+      label: ¿Qué necesitas importar?
+      description: Cuéntanos el formato de origen, el programa de destino y lo que hoy haces a mano. Usa ejemplos inventados.
+      placeholder: "Ejemplo: recibo varias tarifas CSV a la semana y tengo que rehacer los códigos antes de cargarlas en mi tienda."
+    validations:
+      required: true
+  - type: dropdown
+    id: volumen
+    attributes:
+      label: ¿Con qué frecuencia lo harías?
+      options:
+        - Puntualmente
+        - Cada mes
+        - Cada semana
+        - Casi a diario
+    validations:
+      required: true
+  - type: dropdown
+    id: interes_de_pago
+    attributes:
+      label: Interés en el plan de pago
+      options:
+        - "Sí, probaría la API alojada a 9 €/mes si encaja con mi caso."
+        - "Sí, tengo presupuesto y quiero valorar una integración a medida."
+        - "Solo quiero la versión gratuita."
+    validations:
+      required: true
